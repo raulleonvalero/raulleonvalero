@@ -31,6 +31,24 @@
 * 👾 **Assembly Armada (GBRetroDev'24)**
   * *Space shooter* arcade para Game Jam programado **íntegramente en Código Ensamblador** para hardware retro.
     https://icy-beak-studios.itch.io/assembly-armada
+* 🕹️ **Meli through the hells**
+   Prototipo de videojuego desarrollado en unreal engine con diseño e implementación de arte 2D y sprites propios.
+   Creación de hojas de sprites (spritesheets), animaciones cuadro a cuadro e integración directa en la lógica del juego.
+   https://raulleonvalero.itch.io/meli-through-the-hells
+* 📱 **MeliPets** — Publicado en Google Play
+   Videojuego móvil desarrollado para Android y publicado en la Play Store.
+   Optimización de rendimiento para dispositivos móviles, controles táctiles y gestión del ciclo de vida de la aplicación.
+   https://play.google.com/store/apps/details?id=com.raulleonvalero.MeliPets&pcampaignid=web_share
+  * 📱 **ACogerAceituna** — Publicado en Google Play
+   Videojuego móvil de **puzles y progresión por niveles** desarrollado para **Android**
+   Optimización de rendimiento para dispositivos móviles, controles táctiles y gestión del ciclo de vida de la aplicación.
+   https://play.google.com/store/apps/details?id=com.raul.ACogerAceituna&pcampaignid=web_share
+
+  * 🎨 ** Modelado 3D y Arte Técnico (Blender)**
+     Colección de Modelos 3D y Assets para Videojuegos
+    Modelos de arañas con animaciones: https://raulleonvalero.itch.io/low-poly-realistic-animated-spider-pack-wolf-spider-black-widow
+    Modelo persona low-poly: https://raulleonvalero.itch.io/low-poly-kid-stylized-character-base-mesh-blend
+    Modelo candado animado: https://raulleonvalero.itch.io/animated-padlock-key-pack-game-ready-3d-assets
 
 * 🌐 **Plataforma Web Accesible de Gestión**
   * Aplicación web desarrollada con **HTML, CSS, JavaScript y BD** enfocado en usabilidad y accesibilidad universal (modo daltónicos, navegación por teclado).
