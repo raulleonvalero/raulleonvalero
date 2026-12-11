@@ -19,7 +19,7 @@
     https://rua.ua.es/entities/publication/381d1241-d1fa-4491-8acd-142dbf384e90
 
 * ⚙️ **BombaMia**
-  * Desarrollo en **C++** de un **motor gráfico propio desde cero con OpenGL**, reemplazando la fachada inicial de Raylib.
+  * Videojuego desarrollado en **C++** de un **motor gráfico propio desde cero con OpenGL**, reemplazando la fachada inicial de Raylib.
   * Implementación del *game loop*, mecánicas clave y compilación nativa para **Windows y Linux**.
     https://almondstudio.itch.io/bommba-mia
 
